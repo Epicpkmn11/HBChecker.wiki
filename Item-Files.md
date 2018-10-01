@@ -1,6 +1,9 @@
 # How to make a custom item file
 
 The item files are json files, there is an example below, or you can look at the one in the [code](https://github.com/Epicpkmn11/DSi-HB-Checker/) for the one used for DSi CFW.
+
+If you name your file `HBCheckerItems.json` it will be automatically loaded, however you can also manually load files of other names if `HBCheckerItems.json` can't be found
+
 ---
 > JSON
 ```
