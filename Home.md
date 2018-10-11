@@ -4,7 +4,7 @@
 
 ## Usage
 1. Place the `HBChecker.py` script where you want it to check (ex. your DSi's SDNAND SD card)
-1. Place an `HBCheckerFiles.json` file in the same folder
+1. Place an `HBCheckerFiles.json` file in the same folder or Drag/Drop one on after opening
 1. Open `HBChecker.py` using Python
 * Make sure everything you want checked is found (ex. HiyaCFW Main, HiyaCFW JPN, and TWLMenu++)
 * If everything was found and it tells you `No files were missing!`, then you should be good!
